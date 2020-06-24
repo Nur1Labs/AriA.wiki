@@ -1,0 +1,3 @@
+What is AIRLogic?
+
+AIRLogic or Artificial Intelligent Roles Logic is Algorithm based from X11 Family and Xevan Security. now improved on based singular data and multidata purposes. AIRLogic can do running multiple task and auto configuration for developer easy used. And based on CPU Hash, GPU Hash and HyperPoS. in more transaction becomes secured. The sistem used artificial while it's chain keep run. when hardfork and softfork not disturbed.
